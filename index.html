@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="TrueTips helps tipped professionals track earnings, manage savings, and understand their income.">
+    <title>TrueTips | Tip Tracker</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #101714;
+            color: #ffffff;
+            line-height: 1.6;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            padding: 24px 6%;
+            border-bottom: 1px solid #293b31;
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        .accent {
+            color: #39df78;
+        }
+
+        nav a {
+            color: #b5c4bc;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        nav a:hover {
+            color: #39df78;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 100px 20px 70px;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        .tagline {
+            color: #39df78;
+            font-size: 13px;
+            font-weight: bold;
+            letter-spacing: 3px;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            font-size: clamp(38px, 6vw, 64px);
+            line-height: 1.2;
+            margin-bottom: 24px;
+        }
+
+        .hero p {
+            color: #b5c4bc;
+            font-size: 19px;
+            max-width: 650px;
+            margin: auto;
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 20px;
+            max-width: 1100px;
+            padding: 20px;
+            margin: auto;
+        }
+
+        .card {
+            background: #192720;
+            border: 1px solid #304439;
+            border-radius: 16px;
+            padding: 30px;
+        }
+
+        .card h2 {
+            color: #39df78;
+            font-size: 21px;
+            margin-bottom: 12px;
+        }
+
+        .card p {
+            color: #b5c4bc;
+            font-size: 15px;
+        }
+
+        .about {
+            max-width: 750px;
+            margin: auto;
+            text-align: center;
+            padding: 80px 24px;
+        }
+
+        .about h2 {
+            font-size: 32px;
+            margin-bottom: 20px;
+        }
+
+        .about p {
+            color: #b5c4bc;
+        }
+
+        footer {
+            border-top: 1px solid #293b31;
+            text-align: center;
+            padding: 35px 20px;
+            color: #8c9e94;
+            font-size: 14px;
+        }
+
+        footer a {
+            color: #39df78;
+            text-decoration: none;
+            margin: 0 12px;
+        }
+
+        footer p {
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">
+            True<span class="accent">Tips</span>
+        </div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="privacy.html">Privacy</a>
+            <a href="support.html">Support</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="tagline">
+                BUILT FOR TIPPED PROFESSIONALS
+            </div>
+
+            <h1>
+                Your tips. Your money.
+                <span class="accent">Your clarity.</span>
+            </h1>
+
+            <p>
+                Track your earnings, manage your savings,
+                and understand what you really take home.
+                All in one simple, intuitive app.
+            </p>
+        </section>
+
+        <section class="features">
+
+            <div class="card">
+                <h2>Track Earnings</h2>
+                <p>
+                    Record cash tips, card tips, sales,
+                    tip-outs, and hours worked.
+                </p>
+            </div>
+
+            <div class="card">
+                <h2>Powerful Analytics</h2>
+                <p>
+                    Understand your earning trends,
+                    average hourly income, and best
+                    days to work.
+                </p>
+            </div>
+
+            <div class="card">
+                <h2>Manage Savings</h2>
+                <p>
+                    Set personalized savings goals
+                    through customizable savings
+                    percentages.
+                </p>
+            </div>
+
+            <div class="card">
+                <h2>Pay Period Tracking</h2>
+                <p>
+                    Organize your earnings around
+                    your own pay schedule.
+                </p>
+            </div>
+
+            <div class="card">
+                <h2>Personalized Experience</h2>
+                <p>
+                    Customize your themes, shift
+                    categories, and preferences.
+                </p>
+            </div>
+
+            <div class="card">
+                <h2>Data Backup</h2>
+                <p>
+                    Export and import your records
+                    to keep control of your earnings data.
+                </p>
+            </div>
+
+        </section>
+
+        <section class="about">
+            <h2>Built for people who earn tips.</h2>
+
+            <p>
+                TrueTips was created to make tracking
+                variable income easier. Whether you are
+                a server, bartender, or another tipped
+                professional, TrueTips helps you better
+                understand your earnings and take
+                control of your finances.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="support.html">Contact &amp; Support</a>
+
+        <p>&copy; 2026 TrueTips. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
